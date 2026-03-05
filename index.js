@@ -99,4 +99,50 @@ missingNumber()
 
 /**************************************************************************************************************************************************************************************************************/
 
+// Remove duplicates
+const duplicates = [1,1,2,34,5,6,7,4,4,7,3];
+function removeDuplicates(){
+  const unique = []
+  for(let num of duplicates){
+    if(!unique.includes(num)){
+      unique.push(num)
+    }
+  }
+  console.log(unique)
+}
+removeDuplicates()
+
+/**************************************************************************************************************************************************************************************************************/
+
+//Find duplicates
+function duplicatesArray(){
+  const count = {};
+  const dups = [];
+  let objDups = {}
+  
+  for(let num of duplicates){
+   if(!count[num]){
+    count[num] = 1
+   } else{
+    count[num] = count[num] + 1
+   }
+
+   if(count[num] >= 2){
+    dups.push(num)
+    objDups = {
+      ...objDups,
+      [num]:count[num]
+    }
+   }
+  }
+  console.log(count)
+  console.log(dups)
+  console.log(objDups)
+
+} 
+duplicatesArray()
+
+/**************************************************************************************************************************************************************************************************************/
+
+
 
